@@ -191,6 +191,165 @@
             from { transform: rotate(0deg); }
             to { transform: rotate(360deg); }
         }
+
+        /* Mobile responsive styles */
+        @media screen and (max-width: 768px) {
+            .container {
+                padding: 10px;
+                box-shadow: none;
+            }
+
+            .header {
+                padding: 15px;
+                border: 3px solid red;
+            }
+
+            h1 {
+                font-size: 28px;
+                text-shadow: 2px 2px 0 yellow, 4px 4px 0 orange;
+            }
+
+            .header p {
+                font-size: 18px !important;
+            }
+
+            .urgent {
+                padding: 15px;
+                font-size: 16px;
+                margin: 10px 0;
+            }
+
+            .countdown {
+                font-size: 24px;
+                display: block;
+                margin: 10px 0;
+            }
+
+            .urgent span {
+                font-size: 14px !important;
+            }
+
+            .promise {
+                padding: 15px;
+                margin: 10px 0;
+                border: 3px double green;
+            }
+
+            .promise h2 {
+                font-size: 22px;
+                margin-bottom: 10px;
+            }
+
+            .promise ul {
+                font-size: 16px;
+                line-height: 1.8;
+            }
+
+            .testimonial {
+                padding: 15px;
+                margin: 15px 0;
+                border-left: 5px solid gold;
+            }
+
+            .testimonial img {
+                width: 60px;
+                height: 60px;
+                display: block;
+                margin: 0 auto 10px;
+            }
+
+            .testimonial strong {
+                font-size: 16px;
+                display: block;
+                margin-bottom: 10px;
+            }
+
+            .testimonial p {
+                font-size: 14px;
+            }
+
+            .stars {
+                font-size: 20px;
+            }
+
+            .cta-button {
+                width: 95%;
+                padding: 20px;
+                font-size: 22px;
+                margin: 20px auto;
+                border: 3px solid yellow;
+            }
+
+            .cta-button span {
+                font-size: 16px !important;
+            }
+
+            .cta-button:hover {
+                transform: scale(1.05);
+            }
+
+            marquee {
+                font-size: 14px;
+                padding: 8px;
+            }
+
+            .footer {
+                font-size: 10px;
+                padding: 15px;
+                margin-top: 20px;
+            }
+
+            div[style*="text-align: center"] h3 {
+                font-size: 22px !important;
+            }
+
+            div[style*="text-align: center"] p {
+                font-size: 14px !important;
+            }
+
+            div[style*="background: #fff3cd"] h3 {
+                font-size: 20px !important;
+            }
+
+            div[style*="background: #fff3cd"] p {
+                font-size: 14px !important;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            h1 {
+                font-size: 24px;
+            }
+
+            .header p {
+                font-size: 16px !important;
+            }
+
+            .urgent {
+                font-size: 14px;
+            }
+
+            .countdown {
+                font-size: 20px;
+            }
+
+            .promise h2 {
+                font-size: 20px;
+            }
+
+            .promise ul {
+                font-size: 14px;
+            }
+
+            .cta-button {
+                font-size: 20px;
+                padding: 18px;
+            }
+
+            marquee {
+                font-size: 12px;
+            }
+        }
     </style>
 </head>
 <body>
